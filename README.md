@@ -1,16 +1,25 @@
-## Hi there 👋
+# Olá, eu sou Luiz Miguel 👋
 
-<!--
-**LM-PMD/LM-PMD** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Desenvolvimento de Sistemas
 
-Here are some ideas to get you started:
+💻 Interesse em:
+- Desenvolvimento Web
+- Desenvolvimento Mobile
+- Banco de Dados
+- Inteligência Artificial
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Projetos em destaque:
+- ConectaJovem
+- SmartScheduler
+- Sistema de Controle de Estoque
+- Aplicativo Android
+
+📚 Atualmente aprendendo:
+- Java
+- Kotlin
+- Android Studio
+- MySQL
+
+📫 Contato:
+- LinkedIn: seu_linkedin
+- E-mail: seu_email
